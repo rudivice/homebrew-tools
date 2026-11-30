@@ -67,10 +67,10 @@ end
 class CbAppReviews < Formula
   desc "Fetch, translate, store and Slack-post reviews for the CB apps"
   homepage "https://github.com/rudivice/cb-app-reviews"
-  url "https://github.com/rudivice/cb-app-reviews/releases/download/v0.9.2/cb-app-reviews-0.9.2-arm64.tar.gz",
+  url "https://github.com/rudivice/cb-app-reviews/releases/download/v0.10.0/cb-app-reviews-0.10.0-arm64.tar.gz",
       using: GitHubPrivateRepositoryReleaseDownloadStrategy
-  version "0.9.2"
-  sha256 "5e721e7d4638fef2b12f36c5bb78c0882065aab241ba88ea50972404e5999c24"
+  version "0.10.0"
+  sha256 "3464b67fea67cd3661b0bcd9df792d20bc9790886b7fbb94ed10cccb84e9c2ef"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
