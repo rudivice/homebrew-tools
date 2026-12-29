@@ -15,7 +15,7 @@ class Shoetracker < Formula
   url "git@github.com:rwcde/ShoeTracker.git",
       using:    :git,
       tag:      "shoetracker-v1.4.0",
-      revision: "bda424256c8059ede524f05181b403f5ce394632"
+      revision: "8e0a50b2eece559976cf9b23b363d475ed24f62e"
   license "MIT"
   version "1.4.0"
   head "git@github.com:rwcde/ShoeTracker.git", using: :git, branch: "main"
