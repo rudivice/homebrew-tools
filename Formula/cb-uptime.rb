@@ -60,15 +60,15 @@ end
 # SQLite, and report the state to Slack.
 #
 # Distributed as a prebuilt, Developer-ID-signed + notarized arm64 binary (no build, no
-# Xcode). Source (private): https://github.com/rudivice/cb-uptime
+# Xcode). Source (private): https://github.com/rwcde/cb-uptime
 #
 # Requires HOMEBREW_GITHUB_API_TOKEN (a token with read access to the private repo).
 # Bump: run scripts/release-binary.sh in the source repo, upload the tarball to the
 # release, then update url + sha256 here (via `brew-tap-add cb-uptime vX.Y.Z`).
 class CbUptime < Formula
   desc "Synthetic availability monitoring for the Corporate Benefits platforms"
-  homepage "https://github.com/rudivice/cb-uptime"
-  url "https://github.com/rudivice/cb-uptime/releases/download/v0.6.1/cb-uptime-0.6.1-arm64.tar.gz",
+  homepage "https://github.com/rwcde/cb-uptime"
+  url "https://github.com/rwcde/cb-uptime/releases/download/v0.6.1/cb-uptime-0.6.1-arm64.tar.gz",
       using: GitHubPrivateRepositoryReleaseDownloadStrategy
   version "0.6.1"
   sha256 "4fe9f75b19fee69a40b9b3d409e443aceeca78fa329ab793528a1dc630934529"

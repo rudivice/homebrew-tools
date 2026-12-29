@@ -11,14 +11,14 @@
 # `Shoe Tracker/Resources/`.
 class Shoetracker < Formula
   desc "Universal CLI for ShoeTracker CloudKit Public-DB management"
-  homepage "https://github.com/rudivice/ShoeTracker"
-  url "git@github.com:rudivice/ShoeTracker.git",
+  homepage "https://github.com/rwcde/ShoeTracker"
+  url "git@github.com:rwcde/ShoeTracker.git",
       using:    :git,
       tag:      "shoetracker-v1.4.0",
       revision: "bda424256c8059ede524f05181b403f5ce394632"
   license "MIT"
   version "1.4.0"
-  head "git@github.com:rudivice/ShoeTracker.git", using: :git, branch: "main"
+  head "git@github.com:rwcde/ShoeTracker.git", using: :git, branch: "main"
 
   depends_on xcode: ["26.0", :build]
 
