@@ -59,15 +59,15 @@ end
 # German (DeepL), store in SQLite, and post new ones to Slack. Also queries the DB.
 #
 # Distributed as a prebuilt, Developer-ID-signed + notarized arm64 binary (no build, no
-# Xcode). Source (private): https://github.com/rudivice/cb-app-reviews
+# Xcode). Source (private): https://github.com/rwcde/cb-app-reviews
 #
 # Requires HOMEBREW_GITHUB_API_TOKEN (a token with read access to the private repo).
 # Bump: run scripts/release-binary.sh in the source repo, upload the tarball to the
 # release, then update url + sha256 here (via `brew-tap-add cb-app-reviews vX.Y.Z`).
 class CbAppReviews < Formula
   desc "Fetch, translate, store and Slack-post reviews for the CB apps"
-  homepage "https://github.com/rudivice/cb-app-reviews"
-  url "https://github.com/rudivice/cb-app-reviews/releases/download/v0.10.2/cb-app-reviews-0.10.2-arm64.tar.gz",
+  homepage "https://github.com/rwcde/cb-app-reviews"
+  url "https://github.com/rwcde/cb-app-reviews/releases/download/v0.10.2/cb-app-reviews-0.10.2-arm64.tar.gz",
       using: GitHubPrivateRepositoryReleaseDownloadStrategy
   version "0.10.2"
   sha256 "e66b7c73bd1908dc338a8cfa5d973433a2df23fd6e6be0dd68a162a0b68fd90d"
